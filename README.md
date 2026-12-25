@@ -1,1 +1,1 @@
-# shiftly-desktop
+# pipecraft-desktop
